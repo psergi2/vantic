@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Vantic</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:        #0A0A0F;
+      --surface:   #13131A;
+      --border:    #2A2A3A;
+      --primary:   #6C63FF;
+      --text:      #F0F0FF;
+      --text-sub:  #9090B0;
+      --text-muted:#5A5A7A;
+      --max-w:     720px;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── Layout ─────────────────────────────────────────── */
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 24px 24px;
+    }
+    header .inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+    }
+    header .wordmark {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--text);
+      letter-spacing: -0.5px;
+    }
+    header .wordmark span {
+      color: var(--primary);
+    }
+    header .by {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    main {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    /* ── Typography ─────────────────────────────────────── */
+    h1 {
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--text);
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+    }
+    .effective {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 40px;
+    }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text);
+      margin-top: 48px;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2:first-of-type {
+      margin-top: 32px;
+    }
+
+    p { color: var(--text-sub); margin-bottom: 14px; }
+    p:last-child { margin-bottom: 0; }
+
+    ul, ol {
+      color: var(--text-sub);
+      padding-left: 20px;
+      margin-bottom: 14px;
+    }
+    li { margin-bottom: 6px; }
+    li:last-child { margin-bottom: 0; }
+
+    strong { color: var(--text); font-weight: 600; }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+
+    /* ── Info box ───────────────────────────────────────── */
+    .callout {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--primary);
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin: 20px 0;
+    }
+    .callout p { margin: 0; font-size: 15px; }
+
+    /* ── Data table ─────────────────────────────────────── */
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+      font-size: 14px;
+    }
+    .data-table th {
+      text-align: left;
+      padding: 10px 14px;
+      background: var(--surface);
+      color: var(--text-muted);
+      font-weight: 600;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      border-bottom: 1px solid var(--border);
+    }
+    .data-table th:first-child { border-radius: 8px 0 0 0; }
+    .data-table th:last-child  { border-radius: 0 8px 0 0; }
+    .data-table td {
+      padding: 10px 14px;
+      color: var(--text-sub);
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    .data-table tr:last-child td { border-bottom: none; }
+    .data-table td:first-child { color: var(--text); font-weight: 500; }
+
+    @media (max-width: 540px) {
+      h1 { font-size: 26px; }
+      .data-table th, .data-table td { padding: 8px 10px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="inner">
+    <div class="wordmark">V<span>antic</span></div>
+    <div class="by">by Virelo Labs</div>
+  </div>
+</header>
+
+<main>
+  <h1>Privacy Policy</h1>
+  <p class="effective">Effective date: July 17, 2026 &nbsp;·&nbsp; Last updated: July 17, 2026</p>
+
+  <div class="callout">
+    <p>
+      <strong>Short version:</strong> Vantic collects only the minimum data needed to run your account
+      — your email, a user ID, and your in-app progress. We do not collect financial data,
+      banking information, location, contacts, or health data, and we do not sell or share
+      your data with advertisers.
+    </p>
+  </div>
+
+  <p>
+    This Privacy Policy describes how Virelo Labs ("<strong>we</strong>," "<strong>us</strong>,"
+    or "<strong>our</strong>") collects, uses, and protects information about you when you use
+    the Vantic mobile application (the "<strong>App</strong>"). By using Vantic, you agree to
+    the practices described in this policy.
+  </p>
+
+
+  <!-- ── 1. What We Collect ── -->
+  <h2>1. Information We Collect</h2>
+
+  <p>We collect only what is necessary to operate your account and deliver the learning experience.</p>
+
+  <table class="data-table">
+    <thead>
+      <tr>
+        <th>Data</th>
+        <th>Why we collect it</th>
+        <th>Linked to your account?</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Email address</td>
+        <td>Account creation and authentication (via Supabase Auth)</td>
+        <td>Yes</td>
+      </tr>
+      <tr>
+        <td>User ID</td>
+        <td>A unique identifier (Supabase Auth UID) that ties your progress to your account</td>
+        <td>Yes</td>
+      </tr>
+      <tr>
+        <td>Display name</td>
+        <td>Optional — to personalize your in-app experience. You may skip providing one.</td>
+        <td>Yes</td>
+      </tr>
+      <tr>
+        <td>Lessons completed</td>
+        <td>Track your learning progress across paths</td>
+        <td>Yes</td>
+      </tr>
+      <tr>
+        <td>Quiz answers and results</td>
+        <td>Power the adaptive learning session (wrong-answer requeue, concept mastery)</td>
+        <td>Yes</td>
+      </tr>
+      <tr>
+        <td>Streak and heart counts</td>
+        <td>Drive the gamification mechanics of the app</td>
+        <td>Yes</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p><strong>We do not collect:</strong></p>
+  <ul>
+    <li>Financial account numbers, bank credentials, or any banking data</li>
+    <li>Precise or approximate location data</li>
+    <li>Contacts, phone numbers, or address book data</li>
+    <li>Health, fitness, or biometric data</li>
+    <li>Payment card numbers (any future in-app purchases are processed entirely by Apple or Google — we never see your payment details)</li>
+    <li>Browsing history or data from other apps</li>
+    <li>Sensitive personal information of any kind</li>
+  </ul>
+
+
+  <!-- ── 2. How We Use It ── -->
+  <h2>2. How We Use Your Information</h2>
+
+  <p>We use the information we collect for the following purposes:</p>
+  <ul>
+    <li><strong>Account management</strong> — to create and maintain your account, authenticate you when you sign in, and allow you to sign out or delete your account.</li>
+    <li><strong>App functionality</strong> — to save your progress, restore your streak and heart counts across sessions, and personalize the learning path.</li>
+    <li><strong>App improvement</strong> — aggregate, anonymized usage patterns (e.g., which lessons users find hardest) help us improve content quality. We do not build individual behavioral profiles for this purpose.</li>
+    <li><strong>Support</strong> — if you contact us with a question or bug report, we use your email to respond.</li>
+  </ul>
+
+  <p>
+    <strong>We do not use your data for advertising.</strong> We do not build advertising
+    profiles, sell your data to data brokers, or share your information with third-party
+    advertising networks.
+  </p>
+
+
+  <!-- ── 3. How We Share Data ── -->
+  <h2>3. How We Share Your Information</h2>
+
+  <p>We do not sell, rent, or trade your personal information. We share data only in these limited circumstances:</p>
+  <ul>
+    <li>
+      <strong>Infrastructure providers</strong> — your data is stored on
+      <a href="https://supabase.com/privacy" target="_blank" rel="noopener">Supabase</a>,
+      our database and authentication provider. Supabase processes data on our behalf and
+      is contractually required to protect it.
+    </li>
+    <li>
+      <strong>Legal requirements</strong> — we may disclose information if required by law,
+      court order, or to protect the rights, property, or safety of Virelo Labs, our users,
+      or the public.
+    </li>
+    <li>
+      <strong>Business transfers</strong> — if Virelo Labs is acquired or merges with another
+      company, your information may be transferred as part of that transaction. We will notify
+      you before your data is subject to a different privacy policy.
+    </li>
+  </ul>
+
+
+  <!-- ── 4. Data Retention ── -->
+  <h2>4. Data Retention</h2>
+
+  <p>
+    We retain your account data for as long as your account is active. If you delete your
+    account, we will delete your personal information within <strong>30 days</strong>, except
+    where we are required by law to retain it longer (e.g., for fraud prevention or legal
+    compliance).
+  </p>
+  <p>
+    Anonymized, aggregated data (such as aggregate completion rates across all users) may
+    be retained indefinitely because it cannot be linked back to any individual.
+  </p>
+
+
+  <!-- ── 5. Data Security ── -->
+  <h2>5. Data Security</h2>
+
+  <p>
+    We use industry-standard measures to protect your data, including encrypted connections
+    (TLS) for all data in transit and Supabase's row-level security (RLS) policies that
+    ensure your account data can only be accessed by you. No method of transmission or
+    storage is 100% secure; if you become aware of a security issue, please contact us
+    immediately at the address below.
+  </p>
+
+
+  <!-- ── 6. Your Rights ── -->
+  <h2>6. Your Rights and Choices</h2>
+
+  <p>
+    Depending on where you live, you may have certain rights regarding your personal
+    information. Regardless of location, we honor the following requests from any user:
+  </p>
+  <ul>
+    <li>
+      <strong>Access</strong> — you may request a copy of the personal data we hold about you.
+    </li>
+    <li>
+      <strong>Correction</strong> — you may update your display name directly in the App at
+      any time. To correct your email address, contact us.
+    </li>
+    <li>
+      <strong>Deletion</strong> — you may request that we delete your account and all associated
+      personal data. Send a deletion request to the contact email below and we will process it
+      within 30 days.
+    </li>
+    <li>
+      <strong>Opt out of analytics</strong> — aggregate usage analytics can be disabled by
+      contacting us. Note that core app functionality (saving progress) requires the account
+      data described in Section 1.
+    </li>
+  </ul>
+
+  <p>
+    To exercise any of these rights, email us at
+    <a href="mailto:privacy@virelolabs.com">privacy@virelolabs.com</a>.
+    We will respond within 30 days. We may ask you to verify your identity before fulfilling
+    a request.
+  </p>
+
+  <p>
+    <strong>California residents (CCPA/CPRA):</strong> We do not sell or share personal
+    information for cross-context behavioral advertising. You have the right to know, delete,
+    and opt out of sale/sharing. Contact us to exercise these rights.
+  </p>
+
+  <p>
+    <strong>EEA / UK residents (GDPR/UK GDPR):</strong> Our lawful basis for processing your
+    data is performance of our contract with you (operating your account) and our legitimate
+    interests (improving the app). You also have the right to data portability and to lodge a
+    complaint with your local supervisory authority.
+  </p>
+
+
+  <!-- ── 7. Children ── -->
+  <h2>7. Children's Privacy</h2>
+
+  <p>
+    Vantic is not directed at children under the age of 13, and we do not knowingly collect
+    personal information from children under 13. If you are a parent or guardian and believe
+    your child has provided us with personal information, please contact us at
+    <a href="mailto:privacy@virelolabs.com">privacy@virelolabs.com</a> and we will delete
+    that information promptly.
+  </p>
+  <p>
+    If you are between 13 and 18, please review this policy with a parent or guardian before
+    using Vantic.
+  </p>
+
+
+  <!-- ── 8. Changes ── -->
+  <h2>8. Changes to This Policy</h2>
+
+  <p>
+    We may update this Privacy Policy from time to time. When we do, we will update the
+    "Last updated" date at the top of this page. If the changes are material, we will notify
+    you via the email address on your account or via an in-app notice. Your continued use of
+    Vantic after any change constitutes acceptance of the updated policy.
+  </p>
+
+
+  <!-- ── 9. Contact ── -->
+  <h2>9. Contact Us</h2>
+
+  <p>If you have any questions, concerns, or requests related to this Privacy Policy, please reach out:</p>
+  <ul>
+    <li><strong>Email:</strong> <a href="mailto:privacy@virelolabs.com">privacy@virelolabs.com</a></li>
+    <li><strong>Company:</strong> Virelo Labs</li>
+  </ul>
+
+  <p>We aim to respond to all privacy inquiries within 30 days.</p>
+
+</main>
+
+<footer>
+  &copy; 2026 Virelo Labs. All rights reserved. &nbsp;·&nbsp; Vantic
+</footer>
+
+</body>
+</html>
